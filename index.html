@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-портфолио Лановенко Егор П-19</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><span class="logo_color">H</span>ovess</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">обо мне</a></li>
+                    <li><a href="#skills">мои навыки</a></li>
+                    <li><a href="#works">мои работы</a></li>
+                    <li><a href="#order">оформить заказ</a></li>
+                    <li><a href="#feedback">обратная связь</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="about">
+            <h2 class="h">Обо мне</h2>
+            <div class="about_aside">
+                <aside>
+                    <div class="about_text">
+                        <br><br><br>
+                        Я - веб-разработчик, занимаюсь созданием сайтов под ключ. От простых одностраничных лендингов до сложных интернет-магазинов и корпоративных порталов. Моя цель - сделать ваш онлайн-ресурс функциональным, современным и удобным для пользователей.
+                    </div>
+                </aside>
+                <aside>
+                    <img class="about_img" src="img/computer.jpg" alt="">
+                </aside>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2 class="h">Мои навыки</h2>
+            <div class="skills_grid">
+                <div>
+                    <div class="skill_card">
+                        Вёрстка сайтов
+                        <img class="skill_img" src="img/code.png" alt="">
+                    </div>
+                </div>
+                <div>
+                    <div class="skill_card">
+                        Создание макетов сайтов
+                        <img class="skill_img" src="img/figma.png" alt="">
+                    </div>
+                </div>
+                <div>
+                    <div class="skill_card">
+                        Создание дизайна сайтов
+                        <img class="skill_img" src="img/design.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="works">
+            <h2 class="h">Мои работы</h2>
+            <div class="works_grid">
+                <a href="https://hovesss.github.io/site-vizitka/">
+                    <div class="work_item">
+                        <img src="img/сайт визитка.png" alt="Сайт визитка">
+                        <p>Сайт визитка</p>
+                    </div>
+                </a>
+                <a href="https://hovesss.github.io/loop.local/">
+                    <div class="work_item">
+                        <img src="img/кросовок.png" alt="The Loop">
+                        <p>The Loop</p>
+                    </div>
+                </a>
+                <a href="https://hovesss.github.io/down-the-stream/">
+                    <div class="work_item">
+                        <img src="img/река.png" alt="down the stream">
+                        <p>down the stream</p>
+                    </div>
+                </a>
+                <a href="https://hovesss.github.io/First-site/">
+                    <div class="work_item">
+                        <img src="img/первый сайт.png" alt="Первый сайт">
+                        <p>Первый сайт</p>
+                    </div>
+                </a>
+                <a href="https://hovesss.github.io/Melody/">
+                    <div class="work_item">
+                        <img src="img/жк мелодия.png" alt="ЖК Мелодия">
+                        <p>ЖК "Мелодия"</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="order" class="order">
+            <h2 class="order_h">Оформление заказа</h2>
+            <form action="#" method="post" class="order_form">
+                <div class="form_group">
+                    <label>Ваше ФИО</label>
+                    <input type="text" placeholder="Фамилия имя отчество" required>
+                </div>
+                <div class="form_group">
+                    <label>Ваш номер телефона</label>
+                    <input type="tel" placeholder="+7 000 000 00-00" required>
+                </div>
+                <div class="form_group">
+                    <label>Ваша электронная почта</label>
+                    <input type="email" placeholder="example@gmail.com" required>
+                </div>
+                <div class="form_group">
+                    <label for="topic">Выбор услуги</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">ничего</option>
+                        <option value="">Создание макета сайта</option>
+                        <option value="">Вёрстка сайта по готовому макету</option>
+                        <option value="">Создание макета и вёрстка сайта</option>
+                    </select>
+                </div>
+                <input class="form_button" type="submit" value="отправить">
+            </form>
+        </section>
+        </section>
+
+        <footer>
+            <div class="footer_logo" id="feedback"><span class="logo_color">H</span>ovesss</div>
+            <div class="feedback">
+                <div class="footer_feedback">
+                    <p>телефон для обратной связи: <span class="footer_important">+7 950 (741) 66-52</span></p>
+                    <p>почта для обратной связи: <span class="footer_important">lanovenko@mail.ru</span></p>
+                </div>
+                <a href="https://github.com/hovesss"><img class="footer_img" src="img/git.svg" alt=""></a>
+                <a href="#"><img class="footer_img" src="img/tg.svg" alt=""></a>
+                <a href="https://vk.com/id611053641"><img class="footer_img" src="img/vk.svg" alt=""></a>
+            </div>                
+        </footer>
+    </div>
+</body>
+</html>

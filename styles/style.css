@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #6D0092;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    background-color: black;
+}
+
+.logo {
+    padding-left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo_color {
+    color: #9401c5;
+}
+
+.contacts {
+    text-align: right;
+    font-size: 14px;
+    color: #555;
+}
+
+.contacts p {
+    margin: 4px 0;
+}
+
+nav {
+    font-size: 18px;
+    margin: 30px 0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    text-transform: lowercase;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: #6D0092;
+}
+
+section {
+    margin: 50px 0;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.order_h {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: lowercase;
+}
+
+.h {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #222;
+    text-align: center;
+    text-transform: lowercase;
+}
+
+.about_text {
+    text-align: justify;
+    color: #000000;
+    font-size: 18px;
+}
+
+.about_img {
+    max-height: 370px;
+    margin-left: 20px;
+    border-radius: 6px;
+}
+
+.about_aside {
+    display: flex;
+}
+
+
+
+.skills_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.skill_card {
+    color: #fff;
+    background:#6D0092;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.skill_img {
+    padding-top: 10px;
+    max-width: 300px;
+    max-height: 180px;
+}
+
+.works_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.works_grid a {
+    text-decoration: none;
+}
+
+.work_item {
+    background:#6D0092 ;
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.work_item:hover {
+    transform: translateY(-5px);
+}
+
+.work_item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #eee;
+}
+
+.work_item p {
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+.order_form {
+    color: #fff;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form_group {
+    margin-bottom: 25px;
+    background-color: #6D0092;
+    border-radius: 6px;
+    padding: 6px;
+    text-align: center;
+}
+
+.form_group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form_group input .form_group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #fdfdfd;
+}
+
+.form_button {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 16px 40px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.form_button:hover {
+    background: #9401c5;
+}
+
+.order {
+    background-color: #000000;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    color: #666;
+    display: flex;
+    background-color: #000000;
+    border-radius: 6px;
+}
+
+.footer_feedback {
+    margin-right: 100px;
+    width: 370px;
+    margin-bottom: 10px;
+}
+
+.footer_logo {
+    margin-left: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-top: 15px;
+}
+
+.feedback {
+    margin-top: 11px;
+    color: #fff;
+    text-align: left;
+    margin-left: 200px;
+    display: flex;
+}
+
+.footer_important {
+    color: #9401c5;
+    font-weight: bold;
+}
+
+.footer_img {
+    margin-right: 15px;
+}
